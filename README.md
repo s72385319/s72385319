@@ -8,8 +8,7 @@ Trainee / Junior Full-Stack Developer from Ukraine. Focused on **Python Django**
 
 ### Currently Working On
 - Learning C
-- Improving my frontend skills with React
-- Learning Django REST Framework
+- Improving my Django and React skills
 
 ### Tech Stack
 <img src="https://skillicons.dev/icons?i=c,python,js,html,css,django,react,git" />
