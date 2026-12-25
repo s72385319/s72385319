@@ -7,7 +7,7 @@ Trainee / Junior Full-Stack Developer from Ukraine. Focused on **Python Django**
 <!-- https://spotify-github-profile.kittinanx.com/ -->
 
 ### Currently Working On
-- Building full-stack To-Do
+- Learning C
 - Improving my frontend skills with React
 - Learning Django REST Framework
 
